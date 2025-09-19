@@ -10,7 +10,8 @@
    
 ## Frontend (React)
 1. 
-    cd frontend
-    npm install
+    cd frontend \n
+    npm install \n
+   npm install @mui/material @emotion/react @emotion/styled \n
     npm start
 
