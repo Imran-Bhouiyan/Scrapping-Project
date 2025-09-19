@@ -9,9 +9,9 @@
    python -m unittest inshorts_scraper.py
    
 ## Frontend (React)
-1. 
-    cd frontend \n
-    npm install \n
-   npm install @mui/material @emotion/react @emotion/styled \n
+ ```bash
+    cd frontend 
+    npm install 
+   npm install @mui/material @emotion/react @emotion/styled 
     npm start
 
